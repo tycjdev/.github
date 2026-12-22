@@ -13,6 +13,12 @@ And the apps we build along the way, in public.
 
 ---
 
+#### Play it: **[Lanternguard](https://tycj.dev/lanternguard/)**, a free game in your browser
+<a href="https://tycj.dev/lanternguard/"><img src="https://tycj.dev/assets/lanternguard-logo-card.webp" width="480" alt="Lanternguard: three small heroes and a tall hooded figure following a lantern"></a>
+
+Prepare in the light, survive the dark, and keep the lantern burning for seven nights. No sign-up, nothing to install.
+[Watch the trailer](https://youtu.be/RhRu_IyLYlU) · [Code](https://github.com/tycjdev/lanternguard) (MIT for the code; the art, music and story are ours).
+
 #### Open source: **[Sitecast](https://github.com/tycjdev/sitecast)**, a 4D construction viewer
 Drop in a building model (IFC) and a Primavera P6 schedule (XER), link them with suggested matches, and watch the job get built day by day.
 Critical path, schedule health checks and model revision compare. Unreal Engine 5.9 renders the 3D and streams it into a browser app.
