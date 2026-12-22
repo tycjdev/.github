@@ -13,35 +13,66 @@ And the apps we build along the way, in public.
 
 ---
 
-#### Play it: **[Lanternguard](https://tycj.dev/lanternguard/)**, a free game in your browser
-<a href="https://tycj.dev/lanternguard/"><img src="https://tycj.dev/assets/lanternguard-logo-card.webp" width="480" alt="Lanternguard: three small heroes and a tall hooded figure following a lantern"></a>
+#### Things you can play, use and learn from
 
-Prepare in the light, survive the dark, and keep the lantern burning for seven nights. No sign-up, nothing to install.
-[Watch the trailer](https://youtu.be/RhRu_IyLYlU) · [Code](https://github.com/tycjdev/lanternguard) (MIT for the code; the art, music and story are ours).
-
-#### Open source: **[Sitecast](https://github.com/tycjdev/sitecast)**, a 4D construction viewer
-Drop in a building model (IFC) and a Primavera P6 schedule (XER), link them with suggested matches, and watch the job get built day by day.
-Critical path, schedule health checks and model revision compare. Unreal Engine 5.9 renders the 3D and streams it into a browser app.
-Built on synthetic data, MIT licensed.
-
-#### Open source: **[Regulars](https://github.com/tycjdev/regulars)**, a CRM for small businesses
-A complete, multi-company CRM, built with AI from an empty folder to a finished 1.0.0, and filmed as a video series.
-Contacts, a drag-and-drop deals pipeline, tasks and reminders, roles, billing and AI helpers.
-Try the live demo at **[crm.tycj.dev](https://crm.tycj.dev)**. MIT licensed.
-
-#### Run it yourself: **[Backroom](https://github.com/tycjdev/backroom)**, a free IT help desk
-Tickets, devices, what depends on what, and the money spent on software nobody uses. Runs on your own server with Docker, with a sample company to try first.
-[Watch the walkthrough](https://youtu.be/F2jBn4o_TDM). MIT licensed.
-
-#### Learn by doing: three free courses in your browser
-No sign-up, nothing to install, and all the code is open (MIT).
-
-- **[Uplink](https://tycj.dev/uplink/)**: 80 hands-on IT labs for the CCNA, Security+, servers and IT budgets. [Code](https://github.com/tycjdev/uplink)
-- **[Breach](https://tycj.dev/breach/)**: learn how websites get hacked, by fixing one. The OWASP Top 10 as a game. [Code](https://github.com/tycjdev/breach)
-- **[Overload](https://tycj.dev/overload/)**: learn system design by breaking things. 49 short lessons and a sandbox. [Code](https://github.com/tycjdev/overload)
-
-#### Android app: **[Zodiac](https://tycj.dev/blog/zodiac-offline-android-planner/)**, a private planner
-Tasks, health reminders, budget, trips and a private journal, all on the phone. No account, no cloud, no internet permission.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://tycj.dev/lanternguard/"><img src="https://tycj.dev/assets/lanternguard-logo-card.webp" alt="Lanternguard"></a>
+<br><b>Lanternguard</b><br>
+A free tactics game. Prepare in the light, survive the dark, keep the lantern burning for seven nights.<br>
+<a href="https://tycj.dev/lanternguard/">Play</a> · <a href="https://youtu.be/RhRu_IyLYlU">Trailer</a> · <a href="https://github.com/tycjdev/lanternguard">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/tycjdev/backroom"><img src="https://tycj.dev/assets/backroom-logo-card.webp" alt="Backroom"></a>
+<br><b>Backroom</b><br>
+A free IT help desk: tickets, devices, and money spent on software nobody uses. Runs on your own server.<br>
+<a href="https://github.com/tycjdev/backroom">Get it</a> · <a href="https://youtu.be/F2jBn4o_TDM">Walkthrough</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://tycj.dev/uplink/"><img src="https://tycj.dev/assets/uplink-logo-card.webp" alt="Uplink"></a>
+<br><b>Uplink</b><br>
+80 hands-on IT labs for the CCNA, Security+, servers and IT budgets.<br>
+<a href="https://tycj.dev/uplink/">Open</a> · <a href="https://github.com/tycjdev/uplink">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://tycj.dev/breach/"><img src="https://tycj.dev/assets/breach-logo-card.webp" alt="Breach"></a>
+<br><b>Breach</b><br>
+Learn how websites get hacked, by fixing one. The OWASP Top 10 as a game.<br>
+<a href="https://tycj.dev/breach/">Play</a> · <a href="https://github.com/tycjdev/breach">Code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://tycj.dev/overload/"><img src="https://tycj.dev/assets/overload-logo-card.webp" alt="Overload"></a>
+<br><b>Overload</b><br>
+Learn system design by breaking things. 49 short lessons and a sandbox.<br>
+<a href="https://tycj.dev/overload/">Open</a> · <a href="https://github.com/tycjdev/overload">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/tycjdev/sitecast"><img src="https://tycj.dev/assets/sitecast-logo-card.webp" alt="Sitecast"></a>
+<br><b>Sitecast</b><br>
+A 4D construction viewer. Link a building model to its schedule and watch the job get built day by day.<br>
+<a href="https://github.com/tycjdev/sitecast">Code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://crm.tycj.dev"><img src="https://tycj.dev/assets/regulars-logo-card.webp" alt="Regulars"></a>
+<br><b>Regulars</b><br>
+A complete CRM for small businesses, filmed as a video series.<br>
+<a href="https://crm.tycj.dev">Live demo</a> · <a href="https://github.com/tycjdev/regulars">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://tycj.dev/blog/zodiac-offline-android-planner/"><img src="https://tycj.dev/assets/zodiac-logo-card.webp" alt="Zodiac"></a>
+<br><b>Zodiac</b><br>
+A private Android planner. No account, no cloud, no internet permission.<br>
+<a href="https://tycj.dev/blog/zodiac-offline-android-planner/">Read about it</a>
+</td>
+</tr>
+</table>
 
 #### Explainers so far
 DevOps · Git · Docker · Kubernetes · APIs · Good API design · Databases · PostgreSQL 19 for beginners · Self-hosting PostgreSQL · Redis · Logins · OWASP Top 10 · AI chatbots · Nginx vs Apache vs IIS · Microsoft Entra ID · Zero Trust
