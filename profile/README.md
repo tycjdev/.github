@@ -23,6 +23,10 @@ A complete, multi-company CRM, built with AI from an empty folder to a finished 
 Contacts, a drag-and-drop deals pipeline, tasks and reminders, roles, billing and AI helpers.
 Try the live demo at **[crm.tycj.dev](https://crm.tycj.dev)**. MIT licensed.
 
+#### Run it yourself: **[Backroom](https://github.com/tycjdev/backroom)**, a free IT help desk
+Tickets, devices, what depends on what, and the money spent on software nobody uses. Runs on your own server with Docker, with a sample company to try first.
+[Watch the walkthrough](https://youtu.be/F2jBn4o_TDM). MIT licensed.
+
 #### Learn by doing: three free courses in your browser
 No sign-up, nothing to install, and all the code is open (MIT).
 
