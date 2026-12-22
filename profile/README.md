@@ -23,8 +23,12 @@ A complete, multi-company CRM, built with AI from an empty folder to a finished 
 Contacts, a drag-and-drop deals pipeline, tasks and reminders, roles, billing and AI helpers.
 Try the live demo at **[crm.tycj.dev](https://crm.tycj.dev)**. MIT licensed.
 
-#### Free course: **[Overload](https://tycj.dev/overload/)**, learn system design by breaking things
-Build a system from blocks, send it customers and watch what fails. 49 short lessons and a sandbox, in your browser, no sign-up.
+#### Learn by doing: three free courses in your browser
+No sign-up, nothing to install, and all the code is open (MIT).
+
+- **[Uplink](https://tycj.dev/uplink/)**: 80 hands-on IT labs for the CCNA, Security+, servers and IT budgets. [Code](https://github.com/tycjdev/uplink)
+- **[Breach](https://tycj.dev/breach/)**: learn how websites get hacked, by fixing one. The OWASP Top 10 as a game. [Code](https://github.com/tycjdev/breach)
+- **[Overload](https://tycj.dev/overload/)**: learn system design by breaking things. 49 short lessons and a sandbox. [Code](https://github.com/tycjdev/overload)
 
 #### Android app: **[Zodiac](https://tycj.dev/blog/zodiac-offline-android-planner/)**, a private planner
 Tasks, health reminders, budget, trips and a private journal, all on the phone. No account, no cloud, no internet permission.
