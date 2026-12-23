@@ -18,53 +18,61 @@ And the apps we build along the way, in public.
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://tycj.dev/lanternspire/"><img src="https://tycj.dev/assets/lanternspire-logo-card.webp" alt="Lanternspire"></a>
+<br><b>Lanternspire</b><br>
+A free party RPG. A tower with a hundred floors, and every floor is a world. Continues the story of Lanternguard.<br>
+<a href="https://tycj.dev/lanternspire/">Play</a> · <a href="https://youtu.be/-Y8Xi1Xd5ug">Trailer</a>
+</td>
+<td width="50%" valign="top">
 <a href="https://tycj.dev/lanternguard/"><img src="https://tycj.dev/assets/lanternguard-logo-card.webp" alt="Lanternguard"></a>
 <br><b>Lanternguard</b><br>
 A free tactics game. Prepare in the light, survive the dark, keep the lantern burning for seven nights.<br>
 <a href="https://tycj.dev/lanternguard/">Play</a> · <a href="https://youtu.be/RhRu_IyLYlU">Trailer</a> · <a href="https://github.com/tycjdev/lanternguard">Code</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/tycjdev/backroom"><img src="https://tycj.dev/assets/backroom-logo-card.webp" alt="Backroom"></a>
 <br><b>Backroom</b><br>
 A free IT help desk: tickets, devices, and money spent on software nobody uses. Runs on your own server.<br>
 <a href="https://github.com/tycjdev/backroom">Get it</a> · <a href="https://youtu.be/F2jBn4o_TDM">Walkthrough</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://tycj.dev/uplink/"><img src="https://tycj.dev/assets/uplink-logo-card.webp" alt="Uplink"></a>
 <br><b>Uplink</b><br>
 80 hands-on IT labs for the CCNA, Security+, servers and IT budgets.<br>
 <a href="https://tycj.dev/uplink/">Open</a> · <a href="https://github.com/tycjdev/uplink">Code</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://tycj.dev/breach/"><img src="https://tycj.dev/assets/breach-logo-card.webp" alt="Breach"></a>
 <br><b>Breach</b><br>
 Learn how websites get hacked, by fixing one. The OWASP Top 10 as a game.<br>
 <a href="https://tycj.dev/breach/">Play</a> · <a href="https://github.com/tycjdev/breach">Code</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://tycj.dev/overload/"><img src="https://tycj.dev/assets/overload-logo-card.webp" alt="Overload"></a>
 <br><b>Overload</b><br>
 Learn system design by breaking things. 49 short lessons and a sandbox.<br>
 <a href="https://tycj.dev/overload/">Open</a> · <a href="https://github.com/tycjdev/overload">Code</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/tycjdev/sitecast"><img src="https://tycj.dev/assets/sitecast-logo-card.webp" alt="Sitecast"></a>
 <br><b>Sitecast</b><br>
 A 4D construction viewer. Link a building model to its schedule and watch the job get built day by day.<br>
 <a href="https://github.com/tycjdev/sitecast">Code</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://crm.tycj.dev"><img src="https://tycj.dev/assets/regulars-logo-card.webp" alt="Regulars"></a>
 <br><b>Regulars</b><br>
 A complete CRM for small businesses, filmed as a video series.<br>
 <a href="https://crm.tycj.dev">Live demo</a> · <a href="https://github.com/tycjdev/regulars">Code</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://tycj.dev/blog/zodiac-offline-android-planner/"><img src="https://tycj.dev/assets/zodiac-logo-card.webp" alt="Zodiac"></a>
 <br><b>Zodiac</b><br>
