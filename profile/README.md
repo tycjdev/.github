@@ -21,7 +21,7 @@ And the apps we build along the way, in public.
 <a href="https://tycj.dev/lanternspire/"><img src="https://tycj.dev/assets/lanternspire-logo-card.webp" alt="Lanternspire"></a>
 <br><b>Lanternspire</b><br>
 A free party RPG. A tower with a hundred floors, and every floor is a world. Continues the story of Lanternguard.<br>
-<a href="https://tycj.dev/lanternspire/">Play</a> · <a href="https://youtu.be/-Y8Xi1Xd5ug">Trailer</a>
+<a href="https://tycj.dev/lanternspire/">Play</a> · <a href="https://youtu.be/-Y8Xi1Xd5ug">Trailer</a> · <a href="https://github.com/tycjdev/lanternspire">Code</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://tycj.dev/lanternguard/"><img src="https://tycj.dev/assets/lanternguard-logo-card.webp" alt="Lanternguard"></a>
