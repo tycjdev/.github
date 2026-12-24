@@ -27,7 +27,7 @@ Turn a 3D model of a machine into a store for its spare parts: click a part, see
 <a href="https://tycj.dev/blog/homebase-company-it-map-guide/"><img src="https://tycj.dev/assets/homebase-logo-card.webp" alt="Homebase"></a>
 <br><b>Homebase</b><br>
 See a whole company's IT on one live map, with the office floor plan and the help desk that go with it.<br>
-<a href="https://tycj.dev/blog/homebase-company-it-map-guide/">Setup guide</a> · <a href="https://youtu.be/hwEL9Sc1miE">Video</a> · <a href="https://github.com/tycjdev/homebase">Code</a>
+<a href="https://tycj.dev/blog/homebase-company-it-map-guide/">Setup guide</a> · <a href="https://youtu.be/MwHkEN5iOJA">Video</a> · <a href="https://github.com/tycjdev/homebase">Code</a>
 </td>
 </tr>
 <tr>
@@ -35,13 +35,13 @@ See a whole company's IT on one live map, with the office floor plan and the hel
 <a href="https://tycj.dev/blog/stowline-warehouse-app-guide/"><img src="https://tycj.dev/assets/stowline-logo-card.webp" alt="Stowline"></a>
 <br><b>Stowline</b><br>
 Run a warehouse: stock, orders, picking, shipping and invoices, with every move on record.<br>
-<a href="https://tycj.dev/blog/stowline-warehouse-app-guide/">Setup guide</a> · <a href="https://youtu.be/4_OI-DCFsVg">Video</a> · <a href="https://github.com/tycjdev/stowline">Code</a>
+<a href="https://tycj.dev/blog/stowline-warehouse-app-guide/">Setup guide</a> · <a href="https://youtu.be/JRg36jnoLiw">Video</a> · <a href="https://github.com/tycjdev/stowline">Code</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://tycj.dev/blog/everydaywash-laundromat-app-guide/"><img src="https://tycj.dev/assets/everydaywash-logo-card.webp" alt="EverydayWash"></a>
 <br><b>EverydayWash</b><br>
 Run a laundromat, and let customers find it on a map and track their order.<br>
-<a href="https://tycj.dev/blog/everydaywash-laundromat-app-guide/">Setup guide</a> · <a href="https://youtu.be/f0P8OHa0KwE">Video</a> · <a href="https://github.com/tycjdev/everydaywash">Code</a>
+<a href="https://tycj.dev/blog/everydaywash-laundromat-app-guide/">Setup guide</a> · <a href="https://youtu.be/ir6g0fN0x-Q">Video</a> · <a href="https://github.com/tycjdev/everydaywash">Code</a>
 </td>
 </tr>
 <tr>
