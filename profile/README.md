@@ -21,7 +21,7 @@ And the apps we build along the way, in public.
 <a href="https://tycj.dev/blog/partline-spare-parts-store-guide/"><img src="https://tycj.dev/assets/partline-logo-card.webp" alt="Partline"></a>
 <br><b>Partline</b><br>
 Turn a 3D model of a machine into a store for its spare parts: click a part, see the price, ask for a quote.<br>
-<a href="https://tycj.dev/blog/partline-spare-parts-store-guide/">Setup guide</a> · <a href="https://youtu.be/r1euG34ZEpw">Video</a> · <a href="https://github.com/tycjdev/partline">Code</a>
+<a href="https://tycj.dev/blog/partline-spare-parts-store-guide/">Setup guide</a> · <a href="https://youtu.be/H9apQgaQ_Wg">Video</a> · <a href="https://github.com/tycjdev/partline">Code</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://tycj.dev/blog/homebase-company-it-map-guide/"><img src="https://tycj.dev/assets/homebase-logo-card.webp" alt="Homebase"></a>
