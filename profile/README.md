@@ -21,7 +21,7 @@ And the apps we build along the way, in public.
 <a href="https://tycj.dev/logically/"><img src="https://tycj.dev/assets/home-logically.webp" alt="Logically"></a>
 <br><b>Logically</b><br>
 Test your controller logic before you build it: run it, break it on purpose, and get the drawings. For a desktop or tablet.<br>
-<a href="https://tycj.dev/logically/">Open it</a> · <a href="https://github.com/tycjdev/logically">Code</a>
+<a href="https://tycj.dev/logically/">Open it</a> · <a href="https://tycj.dev/blog/test-controller-logic-logically/">Guide</a> · <a href="https://youtu.be/vPdLJdn3ZvQ">Video</a> · <a href="https://github.com/tycjdev/logically">Code</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://tycj.dev/blog/design-a-house-plan-maker/"><img src="https://tycj.dev/assets/planmaker-logo-card.webp" alt="Plan Maker"></a>
