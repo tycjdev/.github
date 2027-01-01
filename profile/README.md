@@ -90,7 +90,7 @@ A free party RPG. A tower with a hundred floors, and every floor is a world. Con
 <td width="50%" valign="top">
 <a href="https://tycj.dev/lanternspire-vs/"><img src="https://tycj.dev/assets/lanternspire-vs-logo-card.webp" alt="Lanternspire VS"></a>
 <br><b>Lanternspire VS</b><br>
-A free tag-team fighting game. Pick two of the six heroes and fight the computer, or a friend on the same keyboard.<br>
+A free fighting game. Choose two heroes and fight another team of two. Play alone against the computer, or with a friend beside you.<br>
 <a href="https://tycj.dev/lanternspire-vs/">Play</a> · <a href="https://github.com/tycjdev/lanternspire-vs">Code</a> · <a href="https://youtu.be/TjAWsbz32rI">Trailer</a>
 </td>
 <td width="50%" valign="top">
